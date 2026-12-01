@@ -1,11 +1,11 @@
 
 name: Update Iowa Weather Data
 
+
 on:
   workflow_dispatch:
-    schedule:
-    - cron: '15 7 * * *'
-      timezone: 'America/Chicago'
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
 
 permissions:
   contents: write
