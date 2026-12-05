@@ -173,10 +173,10 @@
         ]
       },
       "properties": {
-        "name": "21",
+        "name": "20",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 21,
+        "value": 20,
         "units": "mph",
         "date": "2026-12-03"
       }
@@ -299,10 +299,10 @@
         ]
       },
       "properties": {
-        "name": "20",
+        "name": "18",
         "station": "DEH",
         "station_name": "DEH",
-        "value": 20,
+        "value": 18,
         "units": "mph",
         "date": "2026-12-03"
       }
@@ -875,10 +875,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "29",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 30,
+        "value": 29,
         "units": "mph",
         "date": "2026-12-03"
       }
