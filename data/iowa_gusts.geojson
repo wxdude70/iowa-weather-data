@@ -6,17 +6,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -94.9204,
+          41.6994
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "ADU",
+        "station_name": "ADU",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0465,
+          41.4059
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "station": "AIO",
+        "station_name": "AIO",
+        "value": 36,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -92.4013,
           42.5544
         ]
       },
       "properties": {
-        "name": "18",
+        "name": "40",
         "station": "ALO",
         "station_name": "ALO",
-        "value": 18,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -29,12 +65,12 @@
         ]
       },
       "properties": {
-        "name": "16",
+        "name": "41",
         "station": "AMW",
         "station_name": "AMW",
-        "value": 16,
+        "value": 41,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -47,12 +83,30 @@
         ]
       },
       "properties": {
-        "name": "17",
+        "name": "33",
         "station": "AWG",
         "station_name": "AWG",
-        "value": 17,
+        "value": 33,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.2724,
+          43.0796
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "station": "AXA",
+        "station_name": "AXA",
+        "value": 41,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -65,12 +119,12 @@
         ]
       },
       "properties": {
-        "name": "13",
+        "name": "38",
         "station": "BNW",
         "station_name": "BNW",
-        "value": 13,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -83,12 +137,66 @@
         ]
       },
       "properties": {
-        "name": "18",
+        "name": "39",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 18,
+        "value": 39,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.7593,
+          42.743
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "CAV",
+        "station_name": "CAV",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.7604,
+          41.2611
+        ]
+      },
+      "properties": {
+        "name": "35",
+        "station": "CBF",
+        "station_name": "CBF",
+        "value": 35,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.6132,
+          43.073
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "station": "CCY",
+        "station_name": "CCY",
+        "value": 36,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -101,12 +209,48 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "38",
         "station": "CID",
         "station_name": "CID",
-        "value": 23,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.7889,
+          42.0444
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "station": "CIN",
+        "station_name": "CIN",
+        "value": 41,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.5538,
+          42.7304
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "station": "CKP",
+        "station_name": "CKP",
+        "value": 36,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -119,12 +263,48 @@
         ]
       },
       "properties": {
-        "name": "15",
+        "name": "36",
         "station": "CNC",
         "station_name": "CNC",
-        "value": 15,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.3608,
+          41.0188
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "CSQ",
+        "station_name": "CSQ",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.3328,
+          41.8295
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "CWI",
+        "station_name": "CWI",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -137,12 +317,12 @@
         ]
       },
       "properties": {
-        "name": "20",
+        "name": "40",
         "station": "DBQ",
         "station_name": "DBQ",
-        "value": 20,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -155,12 +335,30 @@
         ]
       },
       "properties": {
-        "name": "15",
+        "name": "36",
         "station": "DEH",
         "station_name": "DEH",
-        "value": 15,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.38,
+          41.9842
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "DNS",
+        "station_name": "DNS",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -173,12 +371,12 @@
         ]
       },
       "properties": {
-        "name": "13",
+        "name": "36",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 13,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -191,12 +389,30 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "40",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 23,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.8725,
+          42.4371
+        ]
+      },
+      "properties": {
+        "name": "43",
+        "station": "EBS",
+        "station_name": "EBS",
+        "value": 43,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -209,12 +425,12 @@
         ]
       },
       "properties": {
-        "name": "15",
+        "name": "36",
         "station": "EOK",
         "station_name": "EOK",
-        "value": 15,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -227,12 +443,210 @@
         ]
       },
       "properties": {
-        "name": "17",
+        "name": "42",
         "station": "EST",
         "station_name": "EST",
-        "value": 17,
+        "value": 42,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9834,
+          41.0521
+        ]
+      },
+      "properties": {
+        "name": "40",
+        "station": "FFL",
+        "station_name": "FFL",
+        "value": 40,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.2032,
+          42.5497
+        ]
+      },
+      "properties": {
+        "name": "32",
+        "station": "FOD",
+        "station_name": "FOD",
+        "value": 32,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3267,
+          40.6615
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "FSW",
+        "station_name": "FSW",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.6237,
+          43.2323
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "station": "FXY",
+        "station_name": "FXY",
+        "value": 36,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.7332,
+          41.7097
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "station": "GGI",
+        "station_name": "GGI",
+        "value": 36,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3358,
+          41.5841
+        ]
+      },
+      "properties": {
+        "name": "39",
+        "station": "HNR",
+        "station_name": "HNR",
+        "value": 39,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2244,
+          42.7175
+        ]
+      },
+      "properties": {
+        "name": "35",
+        "station": "HPT",
+        "station_name": "HPT",
+        "value": 35,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.0223,
+          40.7242
+        ]
+      },
+      "properties": {
+        "name": "40",
+        "station": "ICL",
+        "station_name": "ICL",
+        "value": 40,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2651,
+          42.4691
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "IFA",
+        "station_name": "IFA",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9504,
+          42.4544
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "station": "IIB",
+        "station_name": "IIB",
+        "value": 41,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.5695,
+          41.6878
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "IKV",
+        "station_name": "IKV",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -245,12 +659,12 @@
         ]
       },
       "properties": {
-        "name": "20",
+        "name": "38",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 20,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -263,12 +677,12 @@
         ]
       },
       "properties": {
-        "name": "14",
+        "name": "36",
         "station": "LRJ",
         "station_name": "LRJ",
-        "value": 14,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -281,12 +695,12 @@
         ]
       },
       "properties": {
-        "name": "14",
+        "name": "39",
         "station": "LWD",
         "station_name": "LWD",
-        "value": 14,
+        "value": 39,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -299,12 +713,12 @@
         ]
       },
       "properties": {
-        "name": "18",
+        "name": "43",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 18,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -317,12 +731,48 @@
         ]
       },
       "properties": {
-        "name": "14",
+        "name": "39",
         "station": "MIW",
         "station_name": "MIW",
-        "value": 14,
+        "value": 39,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5122,
+          40.9453
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "MPZ",
+        "station_name": "MPZ",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1406,
+          41.367
+        ]
+      },
+      "properties": {
+        "name": "35",
+        "station": "MUT",
+        "station_name": "MUT",
+        "value": 35,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -335,12 +785,12 @@
         ]
       },
       "properties": {
-        "name": "14",
+        "name": "36",
         "station": "MXO",
         "station_name": "MXO",
-        "value": 14,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -353,12 +803,30 @@
         ]
       },
       "properties": {
-        "name": "14",
+        "name": "38",
         "station": "OLZ",
         "station_name": "OLZ",
-        "value": 14,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.4919,
+          41.2273
+        ]
+      },
+      "properties": {
+        "name": "39",
+        "station": "OOA",
+        "station_name": "OOA",
+        "value": 39,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -371,12 +839,120 @@
         ]
       },
       "properties": {
-        "name": "17",
+        "name": "43",
         "station": "OTM",
         "station_name": "OTM",
-        "value": 17,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1114,
+          41.2984
+        ]
+      },
+      "properties": {
+        "name": "35",
+        "station": "OXV",
+        "station_name": "OXV",
+        "value": 35,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9431,
+          41.3989
+        ]
+      },
+      "properties": {
+        "name": "30",
+        "station": "PEA",
+        "station_name": "PEA",
+        "value": 30,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.1606,
+          41.8241
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "PRO",
+        "station_name": "PRO",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.2622,
+          41.0107
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "station": "RDK",
+        "station_name": "RDK",
+        "value": 41,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4112,
+          40.7533
+        ]
+      },
+      "properties": {
+        "name": "39",
+        "station": "SDA",
+        "station_name": "SDA",
+        "value": 39,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.2399,
+          42.5972
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "station": "SLB",
+        "station_name": "SLB",
+        "value": 41,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     },
     {
@@ -389,12 +965,12 @@
         ]
       },
       "properties": {
-        "name": "18",
+        "name": "44",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 18,
+        "value": 44,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -407,12 +983,12 @@
         ]
       },
       "properties": {
-        "name": "12",
+        "name": "40",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 12,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -425,12 +1001,12 @@
         ]
       },
       "properties": {
-        "name": "16",
+        "name": "37",
         "station": "SXK",
         "station_name": "SXK",
-        "value": 16,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     },
     {
@@ -443,12 +1019,48 @@
         ]
       },
       "properties": {
-        "name": "15",
+        "name": "38",
         "station": "TNU",
         "station_name": "TNU",
-        "value": 15,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8983,
+          40.6832
+        ]
+      },
+      "properties": {
+        "name": "38",
+        "station": "TVK",
+        "station_name": "TVK",
+        "value": 38,
+        "units": "mph",
+        "date": "2026-12-06"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.0248,
+          42.2176
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "station": "VTI",
+        "station_name": "VTI",
+        "value": 37,
+        "units": "mph",
+        "date": "2026-12-06"
       }
     }
   ]
