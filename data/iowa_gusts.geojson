@@ -191,10 +191,10 @@
         ]
       },
       "properties": {
-        "name": "36",
+        "name": "35",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 36,
+        "value": 35,
         "units": "mph",
         "date": "2026-12-06"
       }
@@ -713,10 +713,10 @@
         ]
       },
       "properties": {
-        "name": "43",
+        "name": "42",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 43,
+        "value": 42,
         "units": "mph",
         "date": "2026-12-06"
       }
@@ -803,10 +803,10 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "32",
         "station": "OLZ",
         "station_name": "OLZ",
-        "value": 38,
+        "value": 32,
         "units": "mph",
         "date": "2026-12-06"
       }
