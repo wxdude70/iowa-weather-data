@@ -132,6 +132,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -91.1255,
+          40.7729
+        ]
+      },
+      "properties": {
+        "name": "40",
+        "station": "BRL",
+        "station_name": "BRL",
+        "value": 40,
+        "units": "F",
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -93.7593,
           42.743
         ]

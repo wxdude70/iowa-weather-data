@@ -11,10 +11,10 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "19",
         "station": "ADU",
         "station_name": "ADU",
-        "value": 25,
+        "value": 19,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -191,10 +191,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "27",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 28,
+        "value": 27,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -227,10 +227,10 @@
         ]
       },
       "properties": {
-        "name": "21",
+        "name": "19",
         "station": "CIN",
         "station_name": "CIN",
-        "value": 21,
+        "value": 19,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -497,10 +497,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "27",
         "station": "FXY",
         "station_name": "FXY",
-        "value": 30,
+        "value": 27,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -551,10 +551,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "23",
         "station": "HPT",
         "station_name": "HPT",
-        "value": 27,
+        "value": 23,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -569,10 +569,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "23",
         "station": "ICL",
         "station_name": "ICL",
-        "value": 27,
+        "value": 23,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -605,10 +605,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "26",
         "station": "IIB",
         "station_name": "IIB",
-        "value": 28,
+        "value": 26,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -695,10 +695,10 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "24",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 29,
+        "value": 24,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -785,10 +785,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "27",
         "station": "OLZ",
         "station_name": "OLZ",
-        "value": 28,
+        "value": 27,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -875,10 +875,10 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "20",
         "station": "PRO",
         "station_name": "PRO",
-        "value": 23,
+        "value": 20,
         "units": "F",
         "date": "2026-12-17"
       }
@@ -893,10 +893,10 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "23",
         "station": "RDK",
         "station_name": "RDK",
-        "value": 25,
+        "value": 23,
         "units": "F",
         "date": "2026-12-17"
       }
