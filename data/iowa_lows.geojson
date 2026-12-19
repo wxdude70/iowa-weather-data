@@ -425,10 +425,10 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "23",
         "station": "EST",
         "station_name": "EST",
-        "value": 24,
+        "value": 23,
         "units": "F",
         "date": "2026-12-19"
       }
@@ -947,10 +947,10 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "22",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 24,
+        "value": 22,
         "units": "F",
         "date": "2026-12-19"
       }
