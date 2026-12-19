@@ -137,10 +137,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "26",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 28,
+        "value": 26,
         "units": "F",
         "date": "2026-12-18"
       }
@@ -299,10 +299,10 @@
         ]
       },
       "properties": {
-        "name": "20",
+        "name": "17",
         "station": "DBQ",
         "station_name": "DBQ",
-        "value": 20,
+        "value": 17,
         "units": "F",
         "date": "2026-12-18"
       }
@@ -749,10 +749,10 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "23",
         "station": "MUT",
         "station_name": "MUT",
-        "value": 25,
+        "value": 23,
         "units": "F",
         "date": "2026-12-18"
       }
@@ -767,10 +767,10 @@
         ]
       },
       "properties": {
-        "name": "19",
+        "name": "18",
         "station": "MXO",
         "station_name": "MXO",
-        "value": 19,
+        "value": 18,
         "units": "F",
         "date": "2026-12-18"
       }
@@ -911,10 +911,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "27",
         "station": "SDA",
         "station_name": "SDA",
-        "value": 28,
+        "value": 27,
         "units": "F",
         "date": "2026-12-18"
       }
