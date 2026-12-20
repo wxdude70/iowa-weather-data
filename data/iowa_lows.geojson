@@ -65,10 +65,10 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "23",
         "station": "AMW",
         "station_name": "AMW",
-        "value": 24,
+        "value": 23,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -137,10 +137,10 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "29",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 31,
+        "value": 29,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -209,10 +209,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "26",
         "station": "CID",
         "station_name": "CID",
-        "value": 28,
+        "value": 26,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -353,10 +353,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "28",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 30,
+        "value": 28,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -371,10 +371,10 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "27",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 29,
+        "value": 27,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -389,10 +389,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "25",
         "station": "EBS",
         "station_name": "EBS",
-        "value": 27,
+        "value": 25,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -425,10 +425,10 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "30",
         "station": "EST",
         "station_name": "EST",
-        "value": 31,
+        "value": 30,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -461,10 +461,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "FOD",
         "station_name": "FOD",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -479,10 +479,10 @@
         ]
       },
       "properties": {
-        "name": "36",
+        "name": "35",
         "station": "FSW",
         "station_name": "FSW",
-        "value": 36,
+        "value": 35,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -641,10 +641,10 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "24",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 25,
+        "value": 24,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -677,10 +677,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "31",
         "station": "LWD",
         "station_name": "LWD",
-        "value": 32,
+        "value": 31,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -695,10 +695,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "30",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 32,
+        "value": 30,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -713,10 +713,10 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "25",
         "station": "MIW",
         "station_name": "MIW",
-        "value": 26,
+        "value": 25,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -821,10 +821,10 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "25",
         "station": "OTM",
         "station_name": "OTM",
-        "value": 26,
+        "value": 25,
         "units": "F",
         "date": "2026-12-20"
       }
@@ -947,10 +947,10 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "24",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 26,
+        "value": 24,
         "units": "F",
         "date": "2026-12-20"
       }
