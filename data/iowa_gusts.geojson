@@ -209,10 +209,10 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "34",
         "station": "CID",
         "station_name": "CID",
-        "value": 33,
+        "value": 34,
         "units": "mph",
         "date": "2026-12-22"
       }
@@ -353,10 +353,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "33",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 32,
+        "value": 33,
         "units": "mph",
         "date": "2026-12-22"
       }
@@ -947,10 +947,10 @@
         ]
       },
       "properties": {
-        "name": "37",
+        "name": "38",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 37,
+        "value": 38,
         "units": "mph",
         "date": "2026-12-22"
       }
@@ -965,10 +965,10 @@
         ]
       },
       "properties": {
-        "name": "41",
+        "name": "42",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 41,
+        "value": 42,
         "units": "mph",
         "date": "2026-12-22"
       }
