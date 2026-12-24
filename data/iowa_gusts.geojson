@@ -11,12 +11,12 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "38",
         "station": "ADU",
         "station_name": "ADU",
-        "value": 28,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -29,12 +29,12 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "45",
         "station": "AIO",
         "station_name": "AIO",
-        "value": 35,
+        "value": 45,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -47,12 +47,12 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "43",
         "station": "ALO",
         "station_name": "ALO",
-        "value": 28,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -65,12 +65,12 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "49",
         "station": "AMW",
         "station_name": "AMW",
-        "value": 38,
+        "value": 49,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -83,12 +83,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "40",
         "station": "AWG",
         "station_name": "AWG",
-        "value": 26,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -101,12 +101,12 @@
         ]
       },
       "properties": {
-        "name": "36",
+        "name": "44",
         "station": "AXA",
         "station_name": "AXA",
-        "value": 36,
+        "value": 44,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -119,12 +119,12 @@
         ]
       },
       "properties": {
-        "name": "36",
+        "name": "49",
         "station": "BNW",
         "station_name": "BNW",
-        "value": 36,
+        "value": 49,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -137,12 +137,12 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "38",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 33,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -155,12 +155,12 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "46",
         "station": "CAV",
         "station_name": "CAV",
-        "value": 29,
+        "value": 46,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -173,12 +173,12 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "46",
         "station": "CBF",
         "station_name": "CBF",
-        "value": 32,
+        "value": 46,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -191,12 +191,12 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "38",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 28,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -209,12 +209,12 @@
         ]
       },
       "properties": {
-        "name": "34",
+        "name": "46",
         "station": "CID",
         "station_name": "CID",
-        "value": 34,
+        "value": 46,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -227,12 +227,12 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "44",
         "station": "CIN",
         "station_name": "CIN",
-        "value": 30,
+        "value": 44,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -245,12 +245,12 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "37",
         "station": "CKP",
         "station_name": "CKP",
-        "value": 31,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -263,12 +263,12 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "43",
         "station": "CNC",
         "station_name": "CNC",
-        "value": 29,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -281,12 +281,30 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "54",
         "station": "CSQ",
         "station_name": "CSQ",
-        "value": 35,
+        "value": 54,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.3328,
+          41.8295
+        ]
+      },
+      "properties": {
+        "name": "39",
+        "station": "CWI",
+        "station_name": "CWI",
+        "value": 39,
+        "units": "mph",
+        "date": "2026-12-23"
       }
     },
     {
@@ -299,12 +317,12 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "37",
         "station": "DBQ",
         "station_name": "DBQ",
-        "value": 35,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -317,12 +335,12 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "35",
         "station": "DEH",
         "station_name": "DEH",
-        "value": 24,
+        "value": 35,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -335,12 +353,12 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "41",
         "station": "DNS",
         "station_name": "DNS",
-        "value": 29,
+        "value": 41,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -353,12 +371,12 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "47",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 33,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -371,12 +389,12 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "40",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 32,
+        "value": 40,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -389,12 +407,12 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "47",
         "station": "EBS",
         "station_name": "EBS",
-        "value": 38,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -412,7 +430,7 @@
         "station_name": "EOK",
         "value": 32,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -425,12 +443,12 @@
         ]
       },
       "properties": {
-        "name": "37",
+        "name": "47",
         "station": "EST",
         "station_name": "EST",
-        "value": 37,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -443,12 +461,12 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "37",
         "station": "FFL",
         "station_name": "FFL",
-        "value": 30,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -461,12 +479,12 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "33",
         "station": "FOD",
         "station_name": "FOD",
-        "value": 24,
+        "value": 33,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -479,12 +497,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "35",
         "station": "FSW",
         "station_name": "FSW",
-        "value": 26,
+        "value": 35,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -497,12 +515,12 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "38",
         "station": "FXY",
         "station_name": "FXY",
-        "value": 29,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -515,12 +533,12 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "33",
         "station": "GGI",
         "station_name": "GGI",
-        "value": 24,
+        "value": 33,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -533,12 +551,12 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "45",
         "station": "HNR",
         "station_name": "HNR",
-        "value": 33,
+        "value": 45,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -551,12 +569,12 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "38",
         "station": "HPT",
         "station_name": "HPT",
-        "value": 25,
+        "value": 38,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -569,12 +587,12 @@
         ]
       },
       "properties": {
-        "name": "29",
+        "name": "39",
         "station": "I75",
         "station_name": "I75",
-        "value": 29,
+        "value": 39,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -587,12 +605,12 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "47",
         "station": "ICL",
         "station_name": "ICL",
-        "value": 35,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -605,12 +623,12 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "43",
         "station": "IFA",
         "station_name": "IFA",
-        "value": 32,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -623,12 +641,12 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "43",
         "station": "IIB",
         "station_name": "IIB",
-        "value": 25,
+        "value": 43,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -641,12 +659,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "53",
         "station": "IKV",
         "station_name": "IKV",
-        "value": 26,
+        "value": 53,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -659,12 +677,12 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "41",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 23,
+        "value": 41,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -677,12 +695,12 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "37",
         "station": "LRJ",
         "station_name": "LRJ",
-        "value": 32,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -695,12 +713,12 @@
         ]
       },
       "properties": {
-        "name": "39",
+        "name": "52",
         "station": "LWD",
         "station_name": "LWD",
-        "value": 39,
+        "value": 52,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -713,12 +731,12 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "47",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 31,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -731,12 +749,12 @@
         ]
       },
       "properties": {
-        "name": "37",
+        "name": "48",
         "station": "MIW",
         "station_name": "MIW",
-        "value": 37,
+        "value": 48,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -749,12 +767,12 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "36",
         "station": "MPZ",
         "station_name": "MPZ",
-        "value": 28,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -767,12 +785,12 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "36",
         "station": "MUT",
         "station_name": "MUT",
-        "value": 23,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -785,12 +803,12 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "37",
         "station": "MXO",
         "station_name": "MXO",
-        "value": 30,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -803,12 +821,12 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "45",
         "station": "OLZ",
         "station_name": "OLZ",
-        "value": 30,
+        "value": 45,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -821,12 +839,12 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "36",
         "station": "OOA",
         "station_name": "OOA",
-        "value": 28,
+        "value": 36,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -839,12 +857,12 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "46",
         "station": "OTM",
         "station_name": "OTM",
-        "value": 33,
+        "value": 46,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -857,12 +875,12 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "37",
         "station": "OXV",
         "station_name": "OXV",
-        "value": 31,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -875,12 +893,12 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "35",
         "station": "PEA",
         "station_name": "PEA",
-        "value": 24,
+        "value": 35,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -893,12 +911,30 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "44",
         "station": "PRO",
         "station_name": "PRO",
-        "value": 28,
+        "value": 44,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.2622,
+          41.0107
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "station": "RDK",
+        "station_name": "RDK",
+        "value": 33,
+        "units": "mph",
+        "date": "2026-12-23"
       }
     },
     {
@@ -916,7 +952,7 @@
         "station_name": "SDA",
         "value": 40,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -929,12 +965,12 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "41",
         "station": "SLB",
         "station_name": "SLB",
-        "value": 35,
+        "value": 41,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -947,12 +983,12 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "46",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 38,
+        "value": 46,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -965,12 +1001,12 @@
         ]
       },
       "properties": {
-        "name": "42",
+        "name": "47",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 42,
+        "value": 47,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -983,12 +1019,12 @@
         ]
       },
       "properties": {
-        "name": "39",
+        "name": "41",
         "station": "SXK",
         "station_name": "SXK",
-        "value": 39,
+        "value": 41,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -1001,12 +1037,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "45",
         "station": "TNU",
         "station_name": "TNU",
-        "value": 26,
+        "value": 45,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -1019,12 +1055,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "20",
         "station": "TVK",
         "station_name": "TVK",
-        "value": 26,
+        "value": 20,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     },
     {
@@ -1037,12 +1073,12 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "37",
         "station": "VTI",
         "station_name": "VTI",
-        "value": 26,
+        "value": 37,
         "units": "mph",
-        "date": "2026-12-22"
+        "date": "2026-12-23"
       }
     }
   ]
