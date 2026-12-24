@@ -65,10 +65,10 @@
         ]
       },
       "properties": {
-        "name": "49",
+        "name": "50",
         "station": "AMW",
         "station_name": "AMW",
-        "value": 49,
+        "value": 50,
         "units": "mph",
         "date": "2026-12-23"
       }
@@ -389,10 +389,10 @@
         ]
       },
       "properties": {
-        "name": "40",
+        "name": "41",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 40,
+        "value": 41,
         "units": "mph",
         "date": "2026-12-23"
       }
