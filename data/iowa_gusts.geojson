@@ -137,10 +137,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "33",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 32,
+        "value": 33,
         "units": "mph",
         "date": "2026-12-24"
       }
