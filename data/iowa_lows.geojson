@@ -731,10 +731,10 @@
         ]
       },
       "properties": {
-        "name": "12",
+        "name": "13",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 12,
+        "value": 13,
         "units": "F",
         "date": "2026-12-24"
       }
