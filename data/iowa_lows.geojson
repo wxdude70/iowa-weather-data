@@ -389,10 +389,10 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "34",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 35,
+        "value": 34,
         "units": "F",
         "date": "2026-12-26"
       }
@@ -659,10 +659,10 @@
         ]
       },
       "properties": {
-        "name": "26",
+        "name": "25",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 26,
+        "value": 25,
         "units": "F",
         "date": "2026-12-26"
       }
