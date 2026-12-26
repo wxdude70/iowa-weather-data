@@ -191,10 +191,10 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "37",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 38,
+        "value": 37,
         "units": "mph",
         "date": "2026-12-24"
       }
@@ -371,10 +371,10 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "34",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 35,
+        "value": 34,
         "units": "mph",
         "date": "2026-12-24"
       }
@@ -443,10 +443,10 @@
         ]
       },
       "properties": {
-        "name": "45",
+        "name": "44",
         "station": "EST",
         "station_name": "EST",
-        "value": 45,
+        "value": 44,
         "units": "mph",
         "date": "2026-12-24"
       }
@@ -965,10 +965,10 @@
         ]
       },
       "properties": {
-        "name": "43",
+        "name": "42",
         "station": "SPW",
         "station_name": "SPW",
-        "value": 43,
+        "value": 42,
         "units": "mph",
         "date": "2026-12-24"
       }

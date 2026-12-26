@@ -677,10 +677,10 @@
         ]
       },
       "properties": {
-        "name": "15",
+        "name": "14",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 15,
+        "value": 14,
         "units": "F",
         "date": "2026-12-25"
       }
@@ -983,10 +983,10 @@
         ]
       },
       "properties": {
-        "name": "10",
+        "name": "9",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 10,
+        "value": 9,
         "units": "F",
         "date": "2026-12-25"
       }
