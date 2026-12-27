@@ -551,10 +551,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "21",
         "station": "HPT",
         "station_name": "HPT",
-        "value": 27,
+        "value": 21,
         "units": "F",
         "date": "2026-12-26"
       }
@@ -785,10 +785,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "30",
         "station": "MXO",
         "station_name": "MXO",
-        "value": 32,
+        "value": 30,
         "units": "F",
         "date": "2026-12-26"
       }
