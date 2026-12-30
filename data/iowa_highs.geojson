@@ -191,10 +191,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "32",
         "station": "CCY",
         "station_name": "CCY",
-        "value": 30,
+        "value": 32,
         "units": "F",
         "date": "2026-12-29"
       }
