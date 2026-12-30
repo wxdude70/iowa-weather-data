@@ -137,10 +137,10 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "21",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 23,
+        "value": 21,
         "units": "F",
         "date": "2026-12-30"
       }
@@ -258,6 +258,24 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -93.3608,
+          41.0184
+        ]
+      },
+      "properties": {
+        "name": "34",
+        "station": "CNC",
+        "station_name": "CNC",
+        "value": 34,
+        "units": "F",
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -94.3608,
           41.0188
         ]
@@ -281,10 +299,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "CWI",
         "station_name": "CWI",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2026-12-30"
       }
@@ -353,10 +371,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "27",
         "station": "DSM",
         "station_name": "DSM",
-        "value": 28,
+        "value": 27,
         "units": "F",
         "date": "2026-12-30"
       }
@@ -389,10 +407,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "EBS",
         "station_name": "EBS",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2026-12-30"
       }
@@ -479,10 +497,10 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "22",
         "station": "FSW",
         "station_name": "FSW",
-        "value": 23,
+        "value": 22,
         "units": "F",
         "date": "2026-12-30"
       }
