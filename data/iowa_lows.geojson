@@ -497,10 +497,28 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "28",
         "station": "FXY",
         "station_name": "FXY",
-        "value": 30,
+        "value": 28,
+        "units": "F",
+        "date": "2026-12-29"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.7332,
+          41.7097
+        ]
+      },
+      "properties": {
+        "name": "27",
+        "station": "GGI",
+        "station_name": "GGI",
+        "value": 27,
         "units": "F",
         "date": "2026-12-29"
       }
@@ -569,10 +587,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "28",
         "station": "ICL",
         "station_name": "ICL",
-        "value": 30,
+        "value": 28,
         "units": "F",
         "date": "2026-12-29"
       }
