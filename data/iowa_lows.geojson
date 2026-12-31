@@ -245,10 +245,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "CKP",
         "station_name": "CKP",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -299,10 +299,10 @@
         ]
       },
       "properties": {
-        "name": "38",
+        "name": "31",
         "station": "CWI",
         "station_name": "CWI",
-        "value": 38,
+        "value": 31,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -389,10 +389,10 @@
         ]
       },
       "properties": {
-        "name": "30",
+        "name": "29",
         "station": "DVN",
         "station_name": "DVN",
-        "value": 30,
+        "value": 29,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -407,10 +407,10 @@
         ]
       },
       "properties": {
-        "name": "28",
+        "name": "27",
         "station": "EBS",
         "station_name": "EBS",
-        "value": 28,
+        "value": 27,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -479,10 +479,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "FOD",
         "station_name": "FOD",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -677,10 +677,10 @@
         ]
       },
       "properties": {
-        "name": "31",
+        "name": "30",
         "station": "IOW",
         "station_name": "IOW",
-        "value": 31,
+        "value": 30,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -731,10 +731,10 @@
         ]
       },
       "properties": {
-        "name": "25",
+        "name": "24",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 25,
+        "value": 24,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -929,10 +929,10 @@
         ]
       },
       "properties": {
-        "name": "32",
+        "name": "31",
         "station": "RDK",
         "station_name": "RDK",
-        "value": 32,
+        "value": 31,
         "units": "F",
         "date": "2026-12-31"
       }
@@ -1001,10 +1001,10 @@
         ]
       },
       "properties": {
-        "name": "23",
+        "name": "22",
         "station": "SUX",
         "station_name": "SUX",
-        "value": 23,
+        "value": 22,
         "units": "F",
         "date": "2026-12-31"
       }
