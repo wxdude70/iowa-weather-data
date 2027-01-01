@@ -137,10 +137,10 @@
         ]
       },
       "properties": {
-        "name": "33",
+        "name": "32",
         "station": "BRL",
         "station_name": "BRL",
-        "value": 33,
+        "value": 32,
         "units": "F",
         "date": "2027-01-01"
       }
@@ -209,10 +209,10 @@
         ]
       },
       "properties": {
-        "name": "27",
+        "name": "26",
         "station": "CID",
         "station_name": "CID",
-        "value": 27,
+        "value": 26,
         "units": "F",
         "date": "2027-01-01"
       }
@@ -731,10 +731,10 @@
         ]
       },
       "properties": {
-        "name": "24",
+        "name": "22",
         "station": "MCW",
         "station_name": "MCW",
-        "value": 24,
+        "value": 22,
         "units": "F",
         "date": "2027-01-01"
       }
