@@ -209,10 +209,10 @@
         ]
       },
       "properties": {
-        "name": "35",
+        "name": "34",
         "station": "CID",
         "station_name": "CID",
-        "value": 35,
+        "value": 34,
         "units": "F",
         "date": "2027-01-02"
       }
@@ -497,10 +497,10 @@
         ]
       },
       "properties": {
-        "name": "39",
+        "name": "38",
         "station": "FSW",
         "station_name": "FSW",
-        "value": 39,
+        "value": 38,
         "units": "F",
         "date": "2027-01-02"
       }
@@ -1073,10 +1073,10 @@
         ]
       },
       "properties": {
-        "name": "36",
+        "name": "35",
         "station": "VTI",
         "station_name": "VTI",
-        "value": 36,
+        "value": 35,
         "units": "F",
         "date": "2027-01-02"
       }
